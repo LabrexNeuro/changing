@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHANGING | Les avancées du réseau – Décembre 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .com-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .back-link-container {
+            margin-bottom: 1.5rem;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            color: #38C9BB;
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: #0F2B5B;
+            text-decoration: underline;
+        }
+
+        .com-header-card {
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid #D6DFE7;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+            margin-bottom: 2rem;
+        }
+
+        .com-header-card h1 {
+            color: #0F2B5B;
+            font-size: 2rem;
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .com-subtitle {
+            color: #38C9BB;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0;
+            text-align: center;
+        }
+
+        .com-content-card {
+            background: rgba(255, 255, 255, 0.75);
+            border: 1px solid #D6DFE7;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            color: #334155;
+            line-height: 1.7;
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .com-content-card p {
+            text-align: justify;
+        }
+
+        .com-outro p {
+            text-align: center;
+        }
+
+        .com-intro {
+            font-size: 1.1rem;
+            color: #1E293B;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .com-intro p {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        .com-intro p:last-child {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: #0F2B5B;
+        }
+
+        .com-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .com-item {
+            background: rgba(255, 255, 255, 0.85);
+            border-left: 4px solid #38C9BB;
+            border-radius: 6px;
+            padding: 1.25rem 1.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+        }
+
+        .com-item h2 {
+            color: #0F2B5B;
+            font-size: 1.2rem;
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .com-item p {
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+        }
+
+        .com-item p:last-child {
+            margin-bottom: 0;
+        }
+
+        .com-transverse {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .com-transverse h2 {
+            color: #0F2B5B;
+            font-size: 1.2rem;
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .com-transverse p {
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+        }
+
+        .com-transverse p:last-child {
+            margin-bottom: 0;
+        }
+
+        .com-outro {
+            text-align: center;
+            font-weight: 600;
+            color: #0F2B5B;
+            font-size: 1.1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #E2E8F0;
+        }
+
+        .com-outro p {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+        }
+
+        .com-outro p:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="namelogoT.png" alt="Logo CHANGING" class="logo-img-text">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#hero"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+                <li><a href="projet.html"><span class="lang-fr">Le Projet Scientifique</span><span class="lang-en">The Scientific Project</span></a></li>
+                <li><a href="equipe.html"><span class="lang-fr">L'Équipe</span><span class="lang-en">The Team</span></a></li>
+                <li><a href="actualites.html" class="active"><span class="lang-fr">Actualités</span><span class="lang-en">News</span></a></li>
+                <li><a href="contact.html"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+            </ul>
+            
+            <div class="header-options">
+                <div class="accessibility-dropdown">
+                    <button onclick="toggleAccessMenu()" class="access-main-btn" aria-label="Options d'accessibilité" title="Options d'accessibilité">
+                        ♿
+                    </button>
+                    <div id="accessMenu" class="access-menu-content">
+                        <button onclick="toggleHighContrast()" class="access-item">
+                            <span class="lang-fr">Contraste élevé</span><span class="lang-en">High Contrast</span>
+                        </button>
+                        <button onclick="changeFontSize(1)" class="access-item">
+                            <span>Agrandir le texte (A+)</span>
+                        </button>
+                        <button onclick="changeFontSize(-1)" class="access-item">
+                            <span>Réduire le texte (A-)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lang-switch">
+                    <button onclick="setLanguage('fr')" id="btn-fr" class="lang-btn">FR</button>
+                    <span>/</span>
+                    <button onclick="setLanguage('en')" id="btn-en" class="lang-btn">EN</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="com-container">
+        
+        <div class="back-link-container">
+            <a href="actualites.html" class="back-link">
+                ← <span class="lang-fr">Retour aux actualités</span><span class="lang-en">Back to news</span>
+            </a>
+        </div>
+
+        <!-- En-tête de l'article -->
+        <div class="com-header-card">
+            <h1>
+                <span class="lang-fr">CHANGING | Les avancées du réseau – Décembre 2026</span>
+                <span class="lang-en">CHANGING | Network Progress – December 2026</span>
+            </h1>
+            <div class="com-subtitle">INCa_LABREXCMP25-005_20529 | FrenCH reseArch Network aGaINst Glioblastoma</div>
+        </div>
+
+        <!-- Corps du communiqué -->
+        <article class="com-content-card">
+            
+            <div class="com-intro">
+                <p class="lang-fr">Depuis son lancement officiel le 9 octobre, le réseau national CHANGING pose les bases d'une recherche collaborative pour mieux comprendre le glioblastome (GBM) et son environnement proche. Nos équipes s’intéressent plus particulièrement aux GAMC, des cellules immunitaires présentes dans la tumeur qui influencent son évolution et sa résistance aux traitements.</p>
+                <p class="lang-en">Since its official launch on October 9, the CHANGING national network has been laying the groundwork for collaborative research to better understand glioblastoma (GBM) and its immediate microenvironment. Our teams are focusing in particular on GAMCs, immune cells present within the tumor that influence its progression and treatment resistance.</p>
+                
+                <p class="lang-fr">Ces premiers mois ont permis de structurer le réseau, de définir des orientations scientifiques communes et de préparer les premières étapes concrètes des travaux de recherche. Retour sur les avancées de décembre.</p>
+                <p class="lang-en">These first few months have enabled us to structure the network, define shared scientific directions, and prepare the first concrete steps of our research work. Here is a look back at December's progress.</p>
+            </div>
+
+            <div class="com-list">
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Construire la base de données</span>
+                        <span class="lang-en">Building the database</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>Le comité de pilotage du mois de décembre a défini le profil précis des patients qui intégreront l'étude. Ce choix d'une population homogène renforcera la pertinence des analyses.</p>
+                        <p>Le réseau s’appuiera sur deux approches complémentaires : une cohorte rétrospective (analyses des données de patients déjà suivis) et une cohorte prospective (suivi de nouveaux patients), préparée en parallèle.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>In December, the steering committee defined the precise profile of the patients to be included in the study. Selecting a homogeneous population will strengthen the relevance of the analyses.</p>
+                        <p>The network will rely on two complementary approaches: a retrospective cohort (analyzing data from previously followed patients) and a prospective cohort (following newly enrolled patients), being prepared in parallel.</p>
+                    </div>
+                </div>
+
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Organiser le recueil et le partage des données</span>
+                        <span class="lang-en">Organizing data collection and sharing</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>Le dictionnaire de données commun et le formulaire de recueil (eCRF) sont en cours de validation par les différentes équipes du réseau.</p>
+                        <p>Le réseau privilégie dans un premier temps un formulaire classique, renseigné par un attaché de recherche clinique. Cette approche doit permettre de garantir la qualité des données recueillies tout en facilitant la mise en œuvre réglementaire.</p>
+                        <p>En parallèle, un outil d'extraction automatique des informations est testé à Paris, avec des premiers résultats encourageants. Son déploiement pourra intervenir dans un second temps, après validation de cette approche.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>The shared data dictionary and electronic Case Report Form (eCRF) are currently being validated by the various teams across the network.</p>
+                        <p>Initially, the network favors a standard form completed by a clinical research associate. This approach ensures the quality of collected data while facilitating regulatory implementation.</p>
+                        <p>In parallel, an automated information extraction tool is being tested in Paris, yielding encouraging preliminary results. Its deployment may follow in a second phase, once this approach has been validated.</p>
+                    </div>
+                </div>
+
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Mieux comprendre l’environnement de la tumeur</span>
+                        <span class="lang-en">Better understanding the tumor microenvironment</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>Comprendre comment les cellules tumorales et les cellules immunitaires interagissent est au cœur du projet CHANGING.</p>
+                        <p>Les travaux d'analyse spatiale avancent pour observer précisément la localisation et le comportement des cellules immunitaires au cœur de la tumeur.</p>
+                        <p>À Bordeaux, de nouveaux modèles permettent de reproduire une forme spécifique de glioblastome (dite mésenchymateuse) avec un environnement immunitaire riche. Les premiers essais sont encourageants.</p>
+                        <p>Une réunion de coordination est prévue en janvier pour organiser le partage des échantillons entre les différentes équipes.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>Understanding how tumor cells and immune cells interact lies at the heart of the CHANGING project.</p>
+                        <p>Spatial analysis work is progressing to precisely observe the location and behavior of immune cells within the core of the tumor.</p>
+                        <p>In Bordeaux, new models make it possible to replicate a specific form of glioblastoma (known as mesenchymal) featuring a rich immune microenvironment. Initial trials are encouraging.</p>
+                        <p>A coordination meeting is scheduled for January to organize sample sharing among the various teams.</p>
+                    </div>
+                </div>
+
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Associer biologie et intelligence artificielle</span>
+                        <span class="lang-en">Combining biology and artificial intelligence</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>L'analyse de données biologiques complexes nécessite des outils informatiques de pointe.</p>
+                        <p>Les analyses de l'ADN tumoral (méthylome et séquençage par technologie Nanopore) se préparent, en intégrant toute la logistique de transport des échantillons et de stockage sécurisé des données.</p>
+                        <p>Le recrutement d'un spécialiste en science des données (data scientist), partagé entre les équipes de biologie et d'informatique, va être lancé pour accélérer les interactions et le traitement de ces informations.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>Analyzing complex biological data requires cutting-edge computational tools.</p>
+                        <p>Tumor DNA analyses (methylome profiling and Nanopore sequencing) are being prepared, integrating the full logistics of sample transport and secure data storage.</p>
+                        <p>The recruitment of a data scientist, shared between the biology and computational teams, will be launched to accelerate collaboration and data processing.</p>
+                    </div>
+                </div>
+
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Explorer de nouvelles pistes thérapeutiques</span>
+                        <span class="lang-en">Exploring new therapeutic avenues</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>Les tests et les analyses biologiques se poursuivent à Toulouse et à Paris.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>Biological testing and analyses are ongoing in Toulouse and Paris.</p>
+                    </div>
+                </div>
+
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Placer les patients au cœur du projet</span>
+                        <span class="lang-en">Placing patients at the heart of the project</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>La première réunion avec les associations partenaires se tiendra en janvier 2027. Elle permettra notamment de finaliser la charte du comité Patients/Aidants, de définir son rôle dans la gouvernance du réseau et d'organiser le volet dédié aux sciences humaines et sociales.</p>
+                        <p>Le projet prévoit également un suivi préventif des patients, associant évaluation des fonctions cognitives et de la marche, pour mieux repérer les effets de la maladie et des soins. Cette approche combinera des questionnaires de qualité de vie à grande échelle et des entretiens approfondis auprès d'un groupe de patients plus restreint.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>The first meeting with partner patient associations will take place in January 2027. In particular, it will finalize the Patient/Caregiver committee charter, define its role in network governance, and organize the humanities and social sciences component.</p>
+                        <p>The project also plans preventive patient monitoring—combining cognitive function and gait assessments—to better detect the effects of the disease and treatments. This approach will combine large-scale quality-of-life questionnaires with in-depth interviews among a smaller group of patients.</p>
+                    </div>
+                </div>
+
+                <div class="com-item">
+                    <h2>
+                        <span class="lang-fr">Structurer le réseau et développer les collaborations</span>
+                        <span class="lang-en">Structuring the network and developing collaborations</span>
+                    </h2>
+                    <div class="lang-fr">
+                        <p>La structuration administrative et financière du réseau progresse. L'accord de consortium est en cours de finalisation. La liste définitive des équipes participantes a été arrêtée.</p>
+                        <p>Des perspectives de coopération et synergies nationales se dessinent également avec les deux autres réseaux d’excellence, les Labrex COALA et FRAP.</p>
+                    </div>
+                    <div class="lang-en">
+                        <p>The administrative and financial structuring of the network is advancing. The consortium agreement is being finalized, and the definitive list of participating teams has been established.</p>
+                        <p>Opportunities for national cooperation and synergies are also emerging with the two other networks of excellence, the COALA and FRAP Labrex networks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="com-transverse">
+                <h2>
+                    <span class="lang-fr">Les prochaines étapes</span>
+                    <span class="lang-en">Next steps</span>
+                </h2>
+                <div class="lang-fr">
+                    <p>Des recrutements sont en préparation pour renforcer les équipes.</p>
+                    <p>Le premier rapport d'activité sera remis à l’INCa en début d’année. Le prochain comité de pilotage du réseau est prévu le 25 janvier.</p>
+                </div>
+                <div class="lang-en">
+                    <p>Recruitments are in preparation to strengthen the teams.</p>
+                    <p>The first activity report will be submitted to INCa early in the year. The next network steering committee meeting is scheduled for January 25.</p>
+                </div>
+            </div>
+
+            <div class="com-outro">
+                <p class="lang-fr">Merci à toutes les équipes et aux associations partenaires pour leur engagement dans la construction de ce réseau.</p>
+                <p class="lang-en">Thank you to all the teams and partner associations for their commitment to building this network.</p>
+                <p class="lang-fr">Rendez-vous en 2027 pour suivre la suite des avancées de CHANGING !</p>
+                <p class="lang-en">See you in 2027 to follow the next milestones of CHANGING!</p>
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 - CHANGING (FrenCH reseArch Network aGaINst Glioblastoma) <a href="mentions.html" style="color: #fff; text-decoration: underline;">Mentions Légales</a></p>
+    </footer>
+
+    <script src="language.js"></script>
+</body>
+</html>

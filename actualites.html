@@ -102,6 +102,40 @@
             margin-bottom: 1rem;
         }
 
+        /* Lignes mensuelles dans Les Avancées Scientifiques du Réseau */
+        .avancees-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .avancee-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding-bottom: 0.85rem;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .avancee-row:last-child {
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .avancee-label {
+            color: #334155;
+            font-weight: 500;
+        }
+
+        .avancee-actions {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
         /* Liens externes et boutons d'action */
         .actu-link {
             display: inline-flex;
@@ -261,19 +295,40 @@
                                     <span class="lang-fr">Les Avancées Scientifiques du Réseau</span>
                                     <span class="lang-en">Network Progress</span>
                                 </h3>
-                                <div class="actu-meta">
-                                    <span class="actu-meta-item">📅 Novembre 2026</span>
+                            </div>
+                            <div class="avancees-list">
+                                <!-- Ligne 1 (la plus récente) : Décembre 2026 -->
+                                <div class="avancee-row">
+                                    <span class="avancee-label">
+                                        <span class="lang-fr">Ce qui s'est passé en décembre</span>
+                                        <span class="lang-en">What happened in December</span>
+                                    </span>
+                                    <div class="avancee-actions">
+                                        <a href="ComDec26.html" class="actu-link">
+                                            <span class="lang-fr">En savoir plus</span>
+                                            <span class="lang-en">Read more</span>
+                                            <span class="external-icon">↗</span>
+                                        </a>
+                                        <span class="actu-meta-item">📅 <span class="lang-fr">Décembre 2026</span><span class="lang-en">December 2026</span></span>
+                                    </div>
+                                </div>
+
+                                <!-- Ligne 2 : Novembre 2026 -->
+                                <div class="avancee-row">
+                                    <span class="avancee-label">
+                                        <span class="lang-fr">Ce qui s'est passé en novembre</span>
+                                        <span class="lang-en">What happened in November</span>
+                                    </span>
+                                    <div class="avancee-actions">
+                                        <a href="ComNov26.html" class="actu-link">
+                                            <span class="lang-fr">En savoir plus</span>
+                                            <span class="lang-en">Read more</span>
+                                            <span class="external-icon">↗</span>
+                                        </a>
+                                        <span class="actu-meta-item">📅 <span class="lang-fr">Novembre 2026</span><span class="lang-en">November 2026</span></span>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="actu-content">
-                                <p class="lang-fr">Ce qui s'est passé en novembre</p>
-                                <p class="lang-en">What happened in November</p>
-                            </div>
-                            <a href="ComNov26.html" class="actu-link">
-                                <span class="lang-fr">En savoir plus </span>
-                                <span class="lang-en">Read more </span>
-                                <span class="external-icon">↗</span>
-                            </a>
                         </article>
 
                         <!-- ENCART : Kickoff Meeting -->
@@ -529,4 +584,3 @@
     <script src="language.js"></script>
 </body>
 </html>
-```[cite: 5]
